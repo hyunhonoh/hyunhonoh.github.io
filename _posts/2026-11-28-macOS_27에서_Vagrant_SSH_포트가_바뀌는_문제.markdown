@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "macOS 27에서 vagrant ssh 포트가 바뀔 때"
-date:   2026-11-28 21:23:35 +0900
+date:   2026-11-28 20:23:35 +0900
 categories:
 - kubernetes
 tags:
