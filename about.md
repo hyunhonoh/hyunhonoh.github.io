@@ -28,6 +28,7 @@ title: About me
 - ADsP
 - AWS DEA
 - CKA
+- [Databricks Certified Data Engineer Professional](https://credentials.databricks.com/5022834a-3965-4dc6-b4f6-b1765c28e751)
 
 
 ## Activity
