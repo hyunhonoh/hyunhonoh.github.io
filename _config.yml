@@ -1,7 +1,7 @@
 name: data life!!
 description: 잘 나가는 engineer, 근사한 barista, 늘 새로운 early adopter가 되고 싶은 건담아빠.
 meta_description: "IT, Splunk, Data, 일상이야기, MAC OS"
-permalink: /:categories/:title/ 
+permalink: /:categories/:title/
 
 markdown: kramdown
 highlighter: rouge
@@ -23,9 +23,9 @@ owner:
   avatar:         "https://avatars2.githubusercontent.com/u/6688711?s=460&v=4"
   email:          "nohhyunho@outlook.com"
   # Social networking links used in footer. Update and remove as you like.
-  twitter: https://twitter.com/geonsdad
+  # twitter: https://twitter.com/geonsdad
   github: https://github.com/hyunhonoh
-  stackexchange: 
+  stackexchange:
   linkedin: https://www.linkedin.com/in/hyunho-noh-41648395/
   # For Google Authorship https://plus.google.com/authorship
   google_plus:

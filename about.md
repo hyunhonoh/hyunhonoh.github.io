@@ -13,10 +13,13 @@ title: About me
 ![스플렁크자격증배지](/images/splunkcertified.png)
 
 - Data Engineer / Text Mining
+- Splunk on Kubernetes (Splunk Operator for Kubernetes)
+
 
 ## Use programming languages
 - Python, C#, Shell Scripts
-- django, tensorflow, SPL(Search Processing Language) - Splunk
+- SPL(Search Processing Language) - Splunk
+- AWS, Kubernetes, Docker
 
 
 ## Certificate
@@ -25,3 +28,8 @@ title: About me
 - ADsP
 - AWS DEA
 - CKA
+
+
+## Activity
+- 한빛미디어 <나는 리뷰어다> (2021~2023)
+- 강의 이력은 [CV](/cv) 참고
